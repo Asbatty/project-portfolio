@@ -86,7 +86,7 @@ Each one follows the CLAUDE.md "Adding a New Project" steps: `projects/<slug>/in
 - **Before publishing:** confirm the debloat package count and the dates. The source stays
   private: no repo link, and no code excerpts that contain IPs, tokens or keystore details.
 
-### 2d. Remote Beach Closure Sign — `projects/beach-sign/` — **needs photos**
+### 2d. Remote Beach Closure Sign — `projects/beach-sign/` — **text page added Dec 26; still needs photos**
 - **Card:** "A remotely updated beach-closure sign: an Arduino with a cellular shield that
   changes its message when it receives an SMS." Tags: Arduino · Cellular / SMS · Electronics
 - **Meta:** Team project · UW–Madison · Role: circuit design, manufacturing and testing

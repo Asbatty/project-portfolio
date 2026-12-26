@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Remote Beach Closure Sign — Andrew Battenberg</title>
+  <meta name="description" content="A UW–Madison team project: a beach closure sign run by an Arduino with a cellular shield, so its message can be changed by text." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Remote Beach Closure Sign — Andrew Battenberg" />
+  <meta property="og:description" content="A UW–Madison team project: a beach closure sign run by an Arduino with a cellular shield, so its message can be changed by text." />
+  <meta property="og:url" content="https://asbatty.github.io/project-portfolio/projects/beach-sign/" />
+  <meta property="og:image" content="https://asbatty.github.io/project-portfolio/assets/Andrew.jpeg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="../../assets/css/style.css" />
+</head>
+<body>
+
+  <nav>
+    <a class="nav-name" href="../../index.html">Andrew Battenberg</a>
+    <ul class="nav-links">
+      <li><a href="../../index.html">Home</a></li>
+      <li><a href="../index.html">Projects</a></li>
+      <li><a href="../../index.html#about">About</a></li>
+      <li><a href="../../index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="container">
+
+      <div class="project-hero">
+        <div class="breadcrumb">
+          <a href="../../index.html">Home</a>
+          <span>/</span>
+          <a href="../index.html">Projects</a>
+          <span>/</span>
+          <span>Remote Beach Closure Sign</span>
+        </div>
+        <h1>Remote Beach Closure Sign</h1>
+        <p class="subtitle">
+          A beach closure sign that updates from a text message, so people at the beach see closures as
+          soon as they're called.
+        </p>
+        <div class="project-meta">
+          <div class="meta-item">
+            <span class="meta-label">Type</span>
+            <span class="meta-value">Team project, UW–Madison</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Date</span>
+            <span class="meta-value">2024</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Role</span>
+            <span class="meta-value">Circuit design, manufacturing, testing</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-content">
+
+        <div class="content-section">
+          <h2>Overview</h2>
+          <p>
+            Our team built a remotely controlled beach closure sign. An Arduino with a cellular (SIM)
+            shield sits inside the sign, and when it gets an SMS message it changes what the sign says.
+            That way a closure can go up in real time without anyone driving out to the beach.
+          </p>
+        </div>
+
+        <div class="content-section">
+          <h2>My part</h2>
+          <p>
+            I helped with the circuit design and with building the sign. I also implemented and tested
+            the part that receives the SMS messages and updates the sign content.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+    <img id="lightbox-img" src="" alt="" />
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <a href="../index.html" style="color: var(--text-tertiary);">← Back to all projects</a>
+        <span style="color: var(--text-tertiary);">Andrew Battenberg — 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function openLightbox(el) {
+      const img = el.querySelector('img');
+      if (!img) return;
+      document.getElementById('lightbox-img').src = img.src;
+      document.getElementById('lightbox-img').alt = img.alt;
+      document.getElementById('lightbox-caption').textContent = el.dataset.caption || '';
+      document.getElementById('lightbox').classList.add('active');
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('active');
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+  </script>
+
+</body>
+</html>

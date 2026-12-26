@@ -6,9 +6,17 @@ Live site: [asbatty.github.io/project-portfolio](https://asbatty.github.io/proje
 
 ## Projects
 
-- **Mohr's Circle Demo Tool** — strain gauge + ESP32 + MATLAB real-time stress visualiser
-- **Macro Pad** — custom mechanical macro keyboard with display, v1–v3
-- **CCTV Camcorder** — repurposed CCTV camera converted into a handheld camcorder
+Hardware and engineering:
+- **Mohr's Circle Teaching Tool** — strain gauges, ESP32 and a MATLAB app that redraws Mohr's circle live (capstone, ASEE paper)
+- **BLE Macro Keyboard** — Bluetooth macro keyboard with an OLED screen and 3D printed enclosure, v1–v3
+- **CCTV Camcorder** — CCTV camera turned into a battery-powered handheld camcorder
+- **Remote Beach Closure Sign** — Arduino with a cellular shield that updates from SMS (team project)
+- **LED Matrix** — 64×32 RGB panel on an ESP32 in a 3D printed frame (in progress)
+
+Software and systems:
+- **Home Server** — Home Assistant on a Mac mini with Thread/Matter devices
+- **Fire TV HUD** — custom Kotlin launcher for Fire TV
+- **WorksOut** — offline-first lifting tracker (React, TypeScript)
 
 ## Structure
 
