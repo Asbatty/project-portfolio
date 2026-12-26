@@ -35,7 +35,9 @@ project-portfolio/
     ├── worksout/
     │   └── index.html + *.png  — software project; phone screenshots + thumb.jpg
     ├── led-matrix/
-    │   └── index.html          — in-progress placeholder (no images yet)
+    │   └── index.html + led-*.jpg, app-*.png, screens/, thumb.jpg — in progress
+    ├── beach-sign/
+    │   └── index.html          — text only for now (no photos yet; card uses .card-thumb-placeholder)
     ├── fire-tv-hud/
     │   └── index.html + hud-*.jpg, thumb.jpg — Kotlin Fire TV launcher (software group)
     └── home-server/
@@ -170,16 +172,19 @@ preview to feature different projects.
 
 | Project | Gallery | PDF | Downloads | Notes |
 |---|---|---|---|---|
-| macro-pad | 6 images | placeholder only | none | Awaiting PDF writeup |
+| macro-pad (BLE Macro Keyboard) | 6 images | placeholder only | none | Awaiting PDF writeup |
 | mohrs-circle | 11 figures/photos (`.gallery-contain`) | 2 PDFs (Google Docs viewer) | FinalPaper.pdf, ASEE Paper.pdf | Complete; figures pulled from FinalPaper.pdf. The SolidWorks drawing in the report is a teammate's, so it's left out |
 | cctv-camcorder | 1 image | none | none | Text written; build still in progress, needs more photos |
 | worksout | 7 phone screenshots (portrait gallery) | none | none | Complete; screenshots use a seeded demo profile ("Alex") |
 | fire-tv-hud | 5 TV screenshots (`.gallery-wide`) | none | none | Complete. Viewing-history captions on the Continue row are blurred. Source repo stays private (no link) |
 | home-server | 3 tablet (`.gallery-wide .gallery-contain`) + 2 phone (`.gallery-portrait .gallery-contain`) | none | none | Complete. Presence, avatar, camera, masthead and news headlines are blurred in the screenshots |
-| led-matrix | placeholder | none | none | In progress: 64×32 RGB panel (4 mm pitch), ESP32, 3D printed frame. Needs photos, purpose, frame CAD |
+| led-matrix | photos + app screenshots | none | none | In progress: 64×32 RGB panel (4 mm pitch), ESP32, 3D printed frame. Needs purpose, frame CAD |
+| beach-sign | none | none | none | Text only, written from the May and Nov 2026 resumes. Needs photos |
 
 ## Known TODOs
-- See `docs/portfolio-update-plan.md` for the remaining page (Beach Sign, waiting on photos and the new resume).
+- `projects/beach-sign/index.html` — add photos when Andrew finds them (see `docs/portfolio-update-plan.md` §2d)
+- Resume is the source of truth for facts and wording. When `assets/AndrewBattenbergResume.pdf` changes, re-check the
+  Experience section, skills list and project titles/dates against it.
 - `projects/macro-pad/index.html` — replace PDF placeholder section with actual writeup iframe
 - `projects/cctv-camcorder/index.html` — add build photos, CAD of the handle/screen mount, and update "Where it's at" when done
 

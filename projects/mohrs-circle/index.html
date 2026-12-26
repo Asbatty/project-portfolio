@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mohr's Circle Demo Tool — Andrew Battenberg</title>
+  <title>Mohr's Circle Teaching Tool — Andrew Battenberg</title>
   <meta name="description" content="In this senior design project, an aluminum tube with strain gauges, an HX711, and an ESP32 feed a MATLAB app that redraws Mohr&#x27;s circle live. The team wrote it up as an ASEE paper." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Mohr&#x27;s Circle Demo Tool — Andrew Battenberg" />
+  <meta property="og:title" content="Mohr&#x27;s Circle Teaching Tool — Andrew Battenberg" />
   <meta property="og:description" content="In this senior design project, an aluminum tube with strain gauges, an HX711, and an ESP32 feed a MATLAB app that redraws Mohr&#x27;s circle live. The team wrote it up as an ASEE paper." />
   <meta property="og:url" content="https://asbatty.github.io/project-portfolio/projects/mohrs-circle/" />
   <meta property="og:image" content="https://asbatty.github.io/project-portfolio/projects/mohrs-circle/PrototypeReal.jpg" />
@@ -34,9 +34,9 @@
           <span>/</span>
           <a href="../index.html">Projects</a>
           <span>/</span>
-          <span>Mohr's Circle Demo Tool</span>
+          <span>Mohr's Circle Teaching Tool</span>
         </div>
-        <h1>Mohr's Circle Demo Tool</h1>
+        <h1>Mohr's Circle Teaching Tool</h1>
         <p class="subtitle">
           Our senior design team built a teaching tool for stress transformation. Strain gauges on an aluminum tube feed an
           HX711 and an ESP32, and a MATLAB app redraws Mohr's circle as the load changes.
@@ -81,7 +81,8 @@
             rosettes pick up axial and torsional strain, and two uniaxial gauges at midspan pick up
             bending. For the calculations we treated the tube as a cantilever beam. The ESP32 zeroes
             the readings, filters them, and sends stress values over serial to the MATLAB app, which
-            redraws Mohr's circle with every new reading.
+            calculates the principal stresses and principal angle and redraws Mohr's circle with every
+            new reading.
           </p>
         </div>
 
